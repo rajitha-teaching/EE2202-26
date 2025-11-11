@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36518.9 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01-ConsoleApp", "01-ConsoleApp\01-ConsoleApp.csproj", "{2A21C3AD-91F9-4961-9158-5796546F2197}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02-GuessingNubmer", "02-GuessingNubmer\02-GuessingNubmer.csproj", "{EFD21492-829E-4DDD-98F1-5F5493EAD350}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{2A21C3AD-91F9-4961-9158-5796546F2197}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2A21C3AD-91F9-4961-9158-5796546F2197}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2A21C3AD-91F9-4961-9158-5796546F2197}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EFD21492-829E-4DDD-98F1-5F5493EAD350}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFD21492-829E-4DDD-98F1-5F5493EAD350}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFD21492-829E-4DDD-98F1-5F5493EAD350}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFD21492-829E-4DDD-98F1-5F5493EAD350}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
